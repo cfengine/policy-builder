@@ -110,7 +110,7 @@ wheels = [
 
 [[package]]
 name = "cfengine"
-version = "0.24.2"
+version = "0.25.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cf-remote" },
@@ -121,9 +121,9 @@ dependencies = [
     { name = "tree-sitter" },
     { name = "tree-sitter-cfengine" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/34/55/93f7061df00e29cc51b57f36a7adea22ed2eace099dc73c354ca43b462e4/cfengine-0.24.2.tar.gz", hash = "sha256:3800c52b5efad4758cdfe2c750b2c90bc1779187dea5ee4bd51c0799aabcfc11", size = 234531, upload-time = "2026-12-04T13:48:46.765Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/51/23/32a7ffaee638896120d1f7cf804b4ba565a5c0c69a9e24502ef7dcee2abf/cfengine-0.25.0.tar.gz", hash = "sha256:7822b8ecd5f6651e9eaa30aa5a58d43bdacd388c87b66fce31920b19dd6445fc", size = 280259, upload-time = "2026-12-07T11:29:14.918Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c8/8e/77e82be43c1f703660ac1be21f397190352bcfc47ab16e7787b130b9e0b2/cfengine-0.24.2-py3-none-any.whl", hash = "sha256:0290d276a63e0fdd5f0d4f87f593d2aa73731168928c1a694b1fe37b1b534052", size = 123776, upload-time = "2026-12-04T13:48:45.184Z" },
+    { url = "https://files.pythonhosted.org/packages/63/21/781a7ecb0c0f2c85146b85facb299d9a01f28710f3f27e1888e09c0c15f7/cfengine-0.25.0-py3-none-any.whl", hash = "sha256:a1e11e7ca697e84821c48153732c447162718545d50000897bd7ba0b4ff17105", size = 150274, upload-time = "2026-12-07T11:29:13.315Z" },
 ]
 
 [[package]]
